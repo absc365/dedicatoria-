@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>❤️</title>
+
+<style>
+body{
+    margin:0;
+    background:#d7f0dc;
+}
+
+.contenedor{
+    position:relative;
+    width:100%;
+    max-width:1000px;
+    margin:auto;
+}
+
+img{
+    width:100%;
+    display:block;
+}
+
+/* Zona del enlace */
+.link-video{
+    position:absolute;
+
+    /* Ajusta estos valores si es necesario */
+    left:4%;
+    top:41%;
+
+    width:92%;
+    height:6%;
+
+    z-index:10;
+}
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+    <img src="imagen.jpg" alt="">
+
+    <a class="link-video"
+       href="https://youtu.be/Jssf1tk_HMs?si=BPpjUZvGk32Zp_RY"
+       target="_blank"
+       aria-label="Abrir video">
+    </a>
+
+</div>
+
+</body>
+</html>
